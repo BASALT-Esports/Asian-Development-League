@@ -16,7 +16,7 @@
 - Fill the official team application form:
 - 
 - Full list of registered teams:
-- 
+- https://docs.google.com/spreadsheets/d/1DzZ2gDnuS0AedjwwayG-TPSzVxjhxwK4uMT0v9WFt8o/edit?usp=sharing
 
 The event roster will be locked on December 30, 2026. No withdrawals are permitted after the Roster Lock deadline. Any registered team failing to play its scheduled matches will be recorded as a forfeit (FF).
 
