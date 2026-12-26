@@ -14,6 +14,7 @@
 - **Registration Window**: December 27 ‑ December 28, 2026
 -  The registration link will be published on December 27 via BASALT Esoports Github channel.
 - Fill the official team application form:
+- https://docs.google.com/forms/d/e/1FAIpQLSfmfA2XtcDLZ4rybfqKsYDA1wQEWPDjUjIDI6_veipQDIjoYg/viewform?usp=publish-editor
 - 
 - Full list of registered teams:
 - https://docs.google.com/spreadsheets/d/1DzZ2gDnuS0AedjwwayG-TPSzVxjhxwK4uMT0v9WFt8o/edit?usp=sharing
